@@ -1,1 +1,60 @@
-{}
+{
+  "BTC-USDT-SWAP": {
+    "bias": "short",
+    "entry": 46971.3,
+    "stop": 47592.3,
+    "target": 45830.8,
+    "rr": 1.8365699154227804,
+    "rr_net": 1.7609,
+    "fee_rate": 0.0005,
+    "fee_r_est": 0.0756,
+    "sized_with_spec": true,
+    "risk_pct": 0.5,
+    "opened_at": "2026-12-07T03:15:01.229902+00:00",
+    "reasons": [
+      "session: asia 03h UTC",
+      "profile: 13 session bars (need 4)",
+      "value_area: VAL 45830.80 POC 46982.37 VAH 47497.30",
+      "aaa: AAA short \u00b7 VAH fade / absorption wick",
+      "risk: R:R 1.84 (min 1.5)"
+    ],
+    "strategy": "fabio",
+    "risk_usd": 50.0,
+    "qty": 0.0805,
+    "notional": 3781.1896500000003,
+    "stop_dist": 621.0,
+    "risk_usd_actual": 49.990500000000004,
+    "leverage": 0.37811896500000003,
+    "contracts": 8.05,
+    "ct_val": 0.01
+  },
+  "ETH-USDT-SWAP": {
+    "bias": "short",
+    "entry": 1464.21,
+    "stop": 1481.63,
+    "target": 1413.2,
+    "rr": 2.9286906037316887,
+    "rr_net": 2.8442,
+    "fee_rate": 0.0005,
+    "fee_r_est": 0.0841,
+    "sized_with_spec": true,
+    "risk_pct": 0.5,
+    "opened_at": "2026-12-07T03:15:01.651199+00:00",
+    "reasons": [
+      "session: asia 03h UTC",
+      "profile: 13 session bars (need 4)",
+      "value_area: VAL 1413.20 POC 1455.78 VAH 1478.67",
+      "aaa: AAA short \u00b7 VAH fade / absorption wick",
+      "risk: R:R 2.93 (min 1.5)"
+    ],
+    "strategy": "fabio",
+    "risk_usd": 50.0,
+    "qty": 2.87,
+    "notional": 4202.282700000001,
+    "stop_dist": 17.420000000000073,
+    "risk_usd_actual": 49.99540000000021,
+    "leverage": 0.42022827000000007,
+    "contracts": 28.7,
+    "ct_val": 0.1
+  }
+}
