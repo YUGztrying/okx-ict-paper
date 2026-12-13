@@ -1,1 +1,31 @@
-{}
+{
+  "ETH-USDT-SWAP": {
+    "bias": "long",
+    "entry": 1485.0,
+    "stop": 1478.14,
+    "target": 1496.34,
+    "rr": 1.6549381076497196,
+    "rr_net": 1.4366,
+    "fee_rate": 0.0005,
+    "fee_r_est": 0.2165,
+    "sized_with_spec": true,
+    "risk_pct": 0.5,
+    "opened_at": "2026-12-13T09:15:01.103584+00:00",
+    "reasons": [
+      "session: london 09h UTC",
+      "profile: 9 session bars (need 4)",
+      "value_area: VAL 1481.11 POC 1486.53 VAH 1496.34",
+      "aaa: AAA long \u00b7 VAL fade / absorption wick",
+      "risk: R:R 1.65 (min 1.5)"
+    ],
+    "strategy": "fabio",
+    "risk_usd": 50.0,
+    "qty": 7.288,
+    "notional": 10822.68,
+    "stop_dist": 6.8599999999999,
+    "risk_usd_actual": 49.995679999999275,
+    "leverage": 1.082268,
+    "contracts": 72.88,
+    "ct_val": 0.1
+  }
+}
