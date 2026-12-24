@@ -1,1 +1,31 @@
-{}
+{
+  "BTC-USDT-SWAP": {
+    "bias": "short",
+    "entry": 49627.4,
+    "stop": 50070.0,
+    "target": 48140.1,
+    "rr": 3.3608261400099426,
+    "rr_net": 3.2482,
+    "fee_rate": 0.0005,
+    "fee_r_est": 0.1121,
+    "sized_with_spec": true,
+    "risk_pct": 0.5,
+    "opened_at": "2026-12-24T16:30:01.127524+00:00",
+    "reasons": [
+      "session: ny 16h UTC",
+      "profile: 14 session bars (need 4)",
+      "value_area: VAL 48140.10 POC 49587.50 VAH 49970.00",
+      "aaa: AAA short \u00b7 VAH fade / absorption wick",
+      "risk: R:R 3.36 (min 1.5)"
+    ],
+    "strategy": "fabio",
+    "risk_usd": 50.0,
+    "qty": 0.1129,
+    "notional": 5602.93346,
+    "stop_dist": 442.59999999999854,
+    "risk_usd_actual": 49.96953999999984,
+    "leverage": 0.560293346,
+    "contracts": 11.29,
+    "ct_val": 0.01
+  }
+}
